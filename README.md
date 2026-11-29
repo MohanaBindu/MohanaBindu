@@ -17,13 +17,18 @@ Here are some ideas <!-- PROFILE HEADER -->
     <img src="https://img.shields.io/badge/CONTACT_ME-171717?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>to get you started:
+👋 About Me
+I'm Mohana Bindu, a software developer interested in Python development, full-stack engineering, AI engineering, and building practical software applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+I enjoy turning ideas into working applications — from backend APIs and interactive frontend interfaces to AI-powered applications, RAG pipelines, and agentic workflows.
+
+I believe in continuous learning, problem-solving, and building projects that solve real-world problems.
+
+🛠️ Technical Skills
+
+AI Engineering   →  LLMs • RAG • Agentic AI • Tool Calling • MCP
+Backend          →  Python • FastAPI • Django • Nodejs
+Frontend         →  JavaScript • React • HTML • CSS • TypeScript
+Database         →  PostgreSQL • MongoDB • SQLite • SQLAlchemy 
+DevOps           →  Git • Docker • Jenkins • K8s • Linux • observability
 -->
