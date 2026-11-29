@@ -16,8 +16,10 @@ Here are some ideas <!-- PROFILE HEADER -->
   <a href="YOUR_LINKEDIN_URL">
     <img src="https://img.shields.io/badge/CONTACT_ME-171717?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-</p>to get you started:
+  
 👋 About Me
+
+</p>
 I'm Mohana Bindu, a software developer interested in Python development, full-stack engineering, AI engineering, and building practical software applications.
 
 I enjoy turning ideas into working applications — from backend APIs and interactive frontend interfaces to AI-powered applications, RAG pipelines, and agentic workflows.
