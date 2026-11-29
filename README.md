@@ -17,7 +17,7 @@ Here are some ideas <!-- PROFILE HEADER -->
     <img src="https://img.shields.io/badge/CONTACT_ME-171717?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   
-👋 About Me
+<h2>👋 About Me </h2>
 
 </p>
 I'm Mohana Bindu, a software developer interested in Python development, full-stack engineering, AI engineering, and building practical software applications.
