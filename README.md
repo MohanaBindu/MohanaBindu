@@ -20,10 +20,8 @@ Here are some ideas <!-- PROFILE HEADER -->
 <h2>👋 About Me </h2>
 
 I'm Mohana Bindu, a software developer interested in Python development, full-stack engineering, AI engineering, and building practical software applications.
-
 I enjoy turning ideas into working applications — from backend APIs and interactive frontend interfaces to AI-powered applications, RAG pipelines, and agentic workflows.
 
-I believe in continuous learning, problem-solving, and building projects that solve real-world problems.
 
 <h2>🛠️ Technical Skills</h2>
 
