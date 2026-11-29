@@ -10,7 +10,7 @@ Here are some ideas <!-- PROFILE HEADER -->
 <h3 align="center">Software Engineer · Full-Stack · AI Engineering</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=8A2BE2&center=true&vCenter=true&width=650&lines=Python+Developer;Full+Stack+Software+Engineer;Exploring+Generative+AI;Building+Agentic+AI+Applications" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=8A2BE2&center=true&vCenter=true&width=650&lines=Full+Stack+Software+Engineer;Generative+AI;Building+Agentic+AI+Applications" />
 </p>
 
 <p align="center">   <a href="https://github.com/MohanaBindu?tab=repositories">     <img src="https://img.shields.io/badge/REPOSITORIES-333333?style=for-the-badge&logo=github&logoColor=white"/>   </a>   <a href="https://github.com/MohanaBindu?tab=projects">     <img src="https://img.shields.io/badge/VIEW_PROJECTS-171717?style=for-the-badge"/>   </a>   <a href="https://leetcode.com/u/bindurevu1999">     <img src="https://img.shields.io/badge/LEETCODE-333333?style=for-the-badge&logo=leetcode&logoColor=white"/>   </a>   <a href="mailto:https://leetcode.com/u/bindurevu1999/">     <img src="https://img.shields.io/badge/EMAIL-333333?style=for-the-badge&logo=gmail&logoColor=white"/>
